@@ -1,0 +1,82 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 30px;
+    background-image: linear-gradient(to bottom right, pink,  navy);
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+
+form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 10px 10px 20px black;
+}
+
+#itemForm input[type="text"] {
+    width: 100%;
+    border: 2px solid rgb(110, 106, 106);
+}
+
+#itemForm input[type="text"]:focus {
+    border-color: blue;
+}
+
+#itemForm button[type="submit"] {
+    color: white;
+    background-color: rgb(29, 29, 103);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 5px;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+#itemForm button[type="submit"]:hover {
+    background-color: rgb(125, 125, 153);
+}
+
+#errorMessage {
+    color: red;
+    display: block;
+    font-size: small;
+}
+
+#daftar {
+    list-style: none;
+    margin-top: 30px;
+    color: rgb(58, 54, 54);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+   
+}
+
+#daftar li {
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    background-color: whitesmoke;
+    border: 2px solid navy;
+    margin: 5px;
+    border-radius: 5px;
+    padding: 5px;
+    box-shadow: 1px 2px 10px black;
+
+}
+
+#daftar li button {
+    background-color: red;
+    border: 1 px solid black;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.invalid {
+    border-color: red !important;
+}
+
+.valid {
+    border-color: green !important;
+}
